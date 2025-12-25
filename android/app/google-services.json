@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "374822791933",
+    "project_id": "movita-7af4b",
+    "storage_bucket": "movita-7af4b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:374822791933:android:b53ca36ab8ef1902b22c94",
+        "android_client_info": {
+          "package_name": "com.example.movita"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "374822791933-1bi7rji4ja6rmhbbqr1p4rc71gb66k2r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaCIbb-UFNkZq8QKyYH58G2qOqmVskHl4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "374822791933-1bi7rji4ja6rmhbbqr1p4rc71gb66k2r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "374822791933-54965d111jqhlo64q59r8c47nr763o5s.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.movita"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
